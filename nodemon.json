@@ -1,0 +1,10 @@
+{
+  "watch": ["api/dist"],
+  "ext": "js,json",
+  "ignore": [],
+  "exec": "node api/dist/server.js",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": 1000
+}
